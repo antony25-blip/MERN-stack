@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<body>
+    <h1>Form</h1>
+    <!-- user name -->
+    <form>
+        <label for="Name">Name:</label>
+        <input type="text" id="Name" placeholder="Enter your name">
+        <br><br>
+        <!-- password -->
+        <label for="password">Password:</label>
+        <input type="password" id="password" placeholder="Enter your password">
+        <br><br>
+        <!-- phone -->
+        <label for="phone">Phone:</label>
+        <input type="tel" id="phone" placeholder="Enter your phone number">
+        <br><br>
+        <!-- email -->
+        <label for="email">Email:</label>
+        <input type="email" id="email" placeholder="Enter your email">
+        <br><br>
+        <!-- Age -->
+        <label for="age">Age:</label>
+        <input type="number" id="age" placeholder="Enter your age">
+        <br><br>
+        <!-- Date of Birth -->
+        <label for="dateofbirth">Date of birth:</label>
+        <input type="date" id="dateofbirth">
+        <br><br>
+        <!-- Address -->
+        <label for="address">Address:</label>
+        <textarea id="address" placeholder="Enter your address"></textarea>
+        <br><br>
+        <!-- Gender -->
+        <label>Gender:</label>
+        <input name="gender" type="radio" id="ml" >
+        <label for="ml">Male</label>
+        <input name="gender" type="radio" id="fl" >
+        <label for="fl">Female</label>
+        <input name="gender" type="radio" id="ot" >
+        <label for="ot">other</label>
+        <br><br>
+        <!-- Skills -->
+        <label>Skills:</label>
+        <input type="checkbox" id="re">
+        <label for="re">React</label>
+        <input type="checkbox" id="an">
+        <label for="an">Angular</label>
+        <input type="checkbox" id="nd">
+        <label for="nd">Node.js</label>
+        <input type="checkbox" id="py">
+        <label for="py">Python</label>
+        <br><br>
+        <!-- Location -->
+        <label>Location:</label>
+        <select>
+            <option>Delhi</option>
+            <option>Mumbai</option>
+            <option>Chennai</option>
+            <option>Kolkata</option>
+            <option>Kerala </option>
+            <option selected hidden>choose your location</option>
+        </select>
+        <br><br>
+        <!-- file upload -->
+        <label>Upload your resume:</label>
+        <input type="file">
+        <br><br>
+        <!-- button -->
+        <input type="button" Value="Reset">
+        <button>Submit</button>
+    </form>
+</body>
+</html>
