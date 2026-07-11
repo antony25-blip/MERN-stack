@@ -1,0 +1,29 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.row{
+    background-color: rgb(55, 118, 111);
+    width: 100%;
+    height: 400px;
+    display: flex;
+    align-items: end; /* there is start , center */
+    justify-content: space-evenly;  /* there is around , between */
+    flex-direction: column; /* there is coloumn-revers , row , row-reverse */
+}
+
+.col{
+    background-color: blanchedalmond;
+    width: 250px;
+    height: 30px;
+    margin: 10px;
+    padding: 5px;
+}
+
+.col-1{
+    background-color: rgb(246, 37, 37);
+}
+.col-2{
+    background-color: rgb(99, 85, 79);
+}

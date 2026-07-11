@@ -1,0 +1,26 @@
+*{
+    margin:0;
+}
+h1{
+    color: rgb(255, 34, 34);
+    text-align: center;
+    background-color: rgb(210, 121, 121);
+    padding: 20px;
+}
+img{
+    width: 200px;
+    margin-top: 50px;
+    border-radius: 50%;
+}
+div{
+    background-color: rgb(41, 243, 219);
+    width: 300px;
+    height: 400px;
+    margin: 20px;
+    padding: 20px;
+    border: 3px solid rgb(255, 34, 34);
+    float: left;
+}
+h2{
+    margin-left: 50px;
+}
